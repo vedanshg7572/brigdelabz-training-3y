@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1 - Real-Time Live Search</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+        header { background: #2c3e50; color: white; padding: 18px; text-align: center; }
+        main { max-width: 750px; margin: 30px auto; padding: 25px; background: white; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,0.08); }
+        input { width: 100%; padding: 12px; border: 2px solid #ccc; border-radius: 6px; font-size: 1rem; box-sizing: border-box; margin-bottom: 15px; }
+        input:focus { border-color: #3498db; outline: none; }
+        #loading { display: none; color: #2980b9; font-weight: bold; margin-bottom: 12px; }
+        .results-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
+        .product-card { border: 1px solid #e0e0e0; border-radius: 8px; padding: 12px; text-align: center; background: #fafafa; }
+        .product-card img { width: 120px; height: 120px; object-fit: cover; border-radius: 6px; margin-bottom: 8px; }
+        .product-card h3 { margin: 6px 0; font-size: 1rem; }
+        .product-card p { margin: 0; color: #27ae60; font-weight: bold; }
+        .empty-msg { color: #e74c3c; font-weight: bold; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Product Live Search</h1>
+        <p>Run: json-server --watch db.json --port 3001</p>
+    </header>
+
+    <main>
+        <input type="text" id="searchInput" placeholder="Type product name to search...">
+        <div id="loading">Loading products...</div>
+        <div id="results" class="results-grid"></div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="live-search.js"></script>
+</body>
+</html>

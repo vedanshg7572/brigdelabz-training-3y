@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q5 - College Timetable Viewer</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+        header { background: #2c3e50; color: white; padding: 18px; text-align: center; }
+        main { max-width: 650px; margin: 30px auto; padding: 25px; background: white; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,0.08); }
+        .controls { margin-bottom: 20px; display: flex; align-items: center; gap: 12px; }
+        select { padding: 9px 14px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
+        .class-card { padding: 14px 16px; border-left: 4px solid #3498db; background: #f9fbfd; border-radius: 6px; margin-bottom: 12px; }
+        .class-card h3 { margin: 0 0 6px 0; color: #2c3e50; }
+        .class-card p { margin: 3px 0; color: #555; font-size: 0.92rem; }
+        .empty-msg { padding: 20px; text-align: center; color: #7f8c8d; font-weight: bold; background: #fafafa; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>College Timetable Viewer</h1>
+        <p>Run: json-server --watch db.json --port 3005</p>
+    </header>
+
+    <main>
+        <div class="controls">
+            <label for="daySelect"><strong>Select Day:</strong></label>
+            <select id="daySelect">
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="Sunday">Sunday</option>
+            </select>
+        </div>
+
+        <div id="timetableContainer"></div>
+    </main>
+
+    <script src="college-timetable.js"></script>
+</body>
+</html>

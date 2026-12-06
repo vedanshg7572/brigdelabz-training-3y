@@ -1,0 +1,24 @@
+{
+  "users": [
+    { "id": 1, "name": "Vedansh" },
+    { "id": 2, "name": "Priya" },
+    { "id": 3, "name": "Rohit" },
+    { "id": 4, "name": "Sneha" },
+    { "id": 5, "name": "Aman" }
+  ],
+  "orders": [
+    { "id": 101, "userId": 1, "amount": 1200 },
+    { "id": 102, "userId": 2, "amount": 850 },
+    { "id": 103, "userId": 3, "amount": 2400 },
+    { "id": 104, "userId": 4, "amount": 600 },
+    { "id": 105, "userId": 5, "amount": 1500 },
+    { "id": 106, "userId": 1, "amount": 950 }
+  ],
+  "products": [
+    { "id": 1, "name": "Laptop" },
+    { "id": 2, "name": "Mouse" },
+    { "id": 3, "name": "Keyboard" },
+    { "id": 4, "name": "Monitor" },
+    { "id": 5, "name": "Headset" }
+  ]
+}

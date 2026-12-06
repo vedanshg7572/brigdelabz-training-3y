@@ -1,0 +1,10 @@
+{
+  "timetable": [
+    { "id": 1, "day": "Monday", "subject": "Data Structures", "faculty": "Prof. Sharma", "time": "09:00 AM - 10:00 AM" },
+    { "id": 2, "day": "Monday", "subject": "Web Technologies", "faculty": "Prof. Verma", "time": "10:30 AM - 11:30 AM" },
+    { "id": 3, "day": "Tuesday", "subject": "Operating Systems", "faculty": "Dr. Nair", "time": "09:00 AM - 10:00 AM" },
+    { "id": 4, "day": "Wednesday", "subject": "Database Management", "faculty": "Prof. Kulkarni", "time": "11:00 AM - 12:00 PM" },
+    { "id": 5, "day": "Thursday", "subject": "Computer Networks", "faculty": "Dr. Mehta", "time": "02:00 PM - 03:00 PM" },
+    { "id": 6, "day": "Friday", "subject": "Software Engineering", "faculty": "Prof. Iyer", "time": "01:00 PM - 02:00 PM" }
+  ]
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 - Task Manager With Filters</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+        header { background: #2c3e50; color: white; padding: 18px; text-align: center; }
+        main { max-width: 650px; margin: 30px auto; padding: 25px; background: white; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,0.08); }
+        .filter-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+        select { padding: 8px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 0.95rem; }
+        ul { list-style: none; padding: 0; }
+        .task-item { display: flex; justify-content: space-between; align-items: center; padding: 12px; border: 1px solid #e0e0e0; border-radius: 8px; margin-bottom: 10px; background: #fafafa; }
+        .task-left { display: flex; align-items: center; gap: 10px; }
+        .done-text { text-decoration: line-through; color: #888; }
+        .priority { padding: 3px 9px; border-radius: 4px; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; }
+        .high { background: #fadbd8; color: #c0392b; }
+        .medium { background: #fef5e7; color: #d68910; }
+        .low { background: #d4efdf; color: #1e8449; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Task Manager</h1>
+        <p>Run: json-server --watch db.json --port 3003</p>
+    </header>
+
+    <main>
+        <div class="filter-row">
+            <label for="filterSelect"><strong>Filter Tasks:</strong></label>
+            <select id="filterSelect">
+                <option value="all">All Tasks</option>
+                <option value="low">Low Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="high">High Priority</option>
+                <option value="completed">Completed</option>
+            </select>
+        </div>
+
+        <ul id="taskList"></ul>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="task-manager.js"></script>
+</body>
+</html>

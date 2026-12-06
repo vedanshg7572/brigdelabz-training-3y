@@ -1,0 +1,9 @@
+{
+  "users": [
+    { "id": 1, "name": "Vedansh Gupta", "email": "vedansh@gmail.com" },
+    { "id": 2, "name": "Priya Sharma", "email": "priya@gmail.com" },
+    { "id": 3, "name": "Rohit Verma", "email": "rohit@gmail.com" },
+    { "id": 4, "name": "Sneha Patel", "email": "sneha@gmail.com" },
+    { "id": 5, "name": "Aman Joshi", "email": "aman@gmail.com" }
+  ]
+}
