@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1 - Welcome Page Greeting</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f6f8; color: #222; }
+        header { background: #2c3e50; color: white; padding: 20px; text-align: center; }
+        main { max-width: 650px; margin: 30px auto; padding: 25px; background: white; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,0.1); }
+        #greetingText { font-size: 1.5rem; color: #2980b9; cursor: pointer; padding: 12px; background: #eaf4fb; border-radius: 8px; text-align: center; }
+        #welcomeMsg { margin: 18px 0; padding: 14px; background: #eafaf1; border-left: 4px solid #27ae60; border-radius: 4px; }
+        .btn-group { display: flex; gap: 12px; margin-top: 15px; flex-wrap: wrap; }
+        button { padding: 10px 18px; border: none; border-radius: 6px; cursor: pointer; font-size: 0.95rem; color: white; background: #3498db; }
+        button:hover { background: #2980b9; }
+        #toggleWelcomeBtn { background: #27ae60; }
+        #toggleWelcomeBtn:hover { background: #219a52; }
+        .quotes-list { margin-top: 25px; padding-left: 20px; color: #555; }
+        .quotes-list li { margin-bottom: 6px; }
+        footer { text-align: center; padding: 15px; color: #777; font-size: 0.9rem; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Personal Portal</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2 id="greetingText">Loading greeting...</h2>
+            <p id="welcomeMsg">Welcome back, Vedansh! Hope you have a productive coding session today.</p>
+
+            <div class="btn-group">
+                <button id="changeGreetingBtn">Change Greeting</button>
+                <button id="toggleWelcomeBtn">Toggle Welcome Message</button>
+            </div>
+        </section>
+
+        <section>
+            <h3>Today's Focus Items</h3>
+            <ul class="quotes-list">
+                <li>Complete jQuery assignment</li>
+                <li>Practice DOM manipulation</li>
+                <li>Review JavaScript callbacks</li>
+                <li>Push code to GitHub</li>
+                <li>Prepare for mock interview</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vedansh Gupta</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="welcome-greeting.js"></script>
+</body>
+</html>

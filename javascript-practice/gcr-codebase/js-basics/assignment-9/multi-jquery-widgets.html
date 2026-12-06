@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q9 - Multi-jQuery Widgets</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+        header { background: #2c3e50; color: white; padding: 18px; text-align: center; }
+        main { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+        .widget { background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); border: 2px solid transparent; }
+        .widget.active-widget { border-color: #3498db; background: #f4f9fd; }
+        .carousel { position: relative; height: 90px; background: #2c3e50; color: white; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.15rem; }
+        .slide { display: none; }
+        .slide.current { display: block; }
+        button { padding: 9px 15px; border: none; border-radius: 6px; background: #3498db; color: white; cursor: pointer; margin-top: 10px; }
+        .tooltip-item { display: inline-block; padding: 8px 14px; background: #ecf0f1; border-radius: 6px; margin-right: 10px; cursor: pointer; position: relative; }
+        .custom-tooltip { position: absolute; bottom: 115%; left: 50%; transform: translateX(-50%); background: #222; color: white; padding: 5px 10px; border-radius: 4px; font-size: 0.8rem; white-space: nowrap; }
+        .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; }
+        .modal-box { background: white; padding: 25px; border-radius: 10px; max-width: 380px; text-align: center; }
+        footer { text-align: center; padding: 20px; color: #777; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Multi-jQuery Version Dashboard</h1>
+        <p id="versionStatus"></p>
+    </header>
+
+    <main>
+        <section class="widget" id="carouselWidget">
+            <h2>Widget 1: Carousel Slider (jQuery v1.12.4)</h2>
+            <div class="carousel">
+                <div class="slide current">Slide 1: Welcome to Analytics Dashboard</div>
+                <div class="slide">Slide 2: 1,240 Active Users Today</div>
+                <div class="slide">Slide 3: Server Uptime 99.98%</div>
+                <div class="slide">Slide 4: 5 New Pull Requests Merged</div>
+                <div class="slide">Slide 5: Weekly Backup Completed</div>
+            </div>
+            <button id="nextSlideBtn">Next Slide</button>
+        </section>
+
+        <section class="widget" id="notifyWidget">
+            <h2>Widget 2: Notifications & Tooltips (jQuery v3.7.1)</h2>
+            <button id="openModalBtn">Open Notification Modal</button>
+
+            <div style="margin-top: 18px;">
+                <span class="tooltip-item" data-tip="View CPU and memory stats">System Health</span>
+                <span class="tooltip-item" data-tip="3 unread team messages">Messages</span>
+                <span class="tooltip-item" data-tip="Last synced 2 mins ago">Cloud Sync</span>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="notifyModal">
+        <div class="modal-box">
+            <h3>System Notification</h3>
+            <p>Both jQuery 1.12.4 and jQuery 3.7.1 are running side by side using noConflict()!</p>
+            <button id="closeModalBtn">Close</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Multi-Widget Dashboard</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script>
+        // save jQuery 1.12.4 into jq1 and release global $
+        var jq1 = jQuery.noConflict(true);
+    </script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        // save jQuery 3.7.1 into jq2 and release global $
+        var jq2 = jQuery.noConflict(true);
+    </script>
+    <script src="multi-jquery-widgets.js"></script>
+</body>
+</html>

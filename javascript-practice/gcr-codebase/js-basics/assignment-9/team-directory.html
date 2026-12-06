@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q5 - Team Members Directory</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+        header { background: #2c3e50; color: white; padding: 18px; text-align: center; }
+        main { max-width: 750px; margin: 25px auto; padding: 0 20px; }
+        .actions { margin-bottom: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+        button { padding: 9px 15px; border: none; border-radius: 6px; background: #3498db; color: white; cursor: pointer; }
+        button:hover { background: #2980b9; }
+        .department { background: white; padding: 18px; border-radius: 10px; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .dept-title { margin: 0 0 12px 0; cursor: pointer; color: #2c3e50; display: flex; justify-content: space-between; align-items: center; }
+        .manager { padding: 10px 14px; background: #eaf2f8; border-left: 4px solid #2980b9; border-radius: 5px; cursor: pointer; font-weight: bold; margin-bottom: 10px; }
+        .reports { list-style: none; padding-left: 18px; margin: 0; }
+        .employee { padding: 10px; margin-bottom: 6px; background: #f9f9f9; border-radius: 5px; cursor: pointer; border: 1px solid #e5e5e5; }
+        .contact-info { display: none; font-size: 0.85rem; color: #555; padding: 4px 10px 8px; }
+        .highlight-report { background: #fff3cd !important; border-color: #f39c12; }
+        .highlight-sibling { background: #d5f5e3 !important; border-color: #27ae60; }
+        footer { text-align: center; padding: 20px; color: #777; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Team Members Directory</h1>
+    </header>
+
+    <main>
+        <div class="actions">
+            <button id="randomEmpBtn">Highlight Siblings of Random Employee</button>
+        </div>
+
+        <section class="department">
+            <h2 class="dept-title">
+                <span>Engineering Department</span>
+                <button class="toggle-team-btn">Collapse/Expand</button>
+            </h2>
+            <div class="team-body">
+                <div class="manager">Manager: Rahul Sharma (Click to highlight reports)</div>
+                <ul class="reports">
+                    <li class="employee">Vedansh Gupta - Frontend Dev</li>
+                    <li class="contact-info">Email: vedansh@company.com | Ext: 101</li>
+                    <li class="employee">Priya Verma - Backend Dev</li>
+                    <li class="contact-info">Email: priya@company.com | Ext: 102</li>
+                    <li class="employee">Aman Joshi - QA Engineer</li>
+                    <li class="contact-info">Email: aman@company.com | Ext: 103</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="department">
+            <h2 class="dept-title">
+                <span>Design Department</span>
+                <button class="toggle-team-btn">Collapse/Expand</button>
+            </h2>
+            <div class="team-body">
+                <div class="manager">Manager: Neha Kapoor (Click to highlight reports)</div>
+                <ul class="reports">
+                    <li class="employee">Riya Mehta - UI Designer</li>
+                    <li class="contact-info">Email: riya@company.com | Ext: 201</li>
+                    <li class="employee">Karan Malhotra - UX Researcher</li>
+                    <li class="contact-info">Email: karan@company.com | Ext: 202</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Company Directory</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="team-directory.js"></script>
+</body>
+</html>

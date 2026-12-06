@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q6 - Event Subscription Panel</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+        header { background: #2c3e50; color: white; padding: 18px; text-align: center; }
+        main { max-width: 650px; margin: 30px auto; padding: 25px; background: white; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,0.08); }
+        .top-controls { display: flex; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
+        input { flex: 1; padding: 9px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 0.95rem; }
+        button { padding: 9px 14px; border: none; border-radius: 6px; cursor: pointer; color: white; background: #3498db; }
+        button:hover { background: #2980b9; }
+        .sub-btn { background: #27ae60; }
+        .unsub-btn { background: #e67e22; }
+        .remove-btn { background: #e74c3c; }
+        .topic-list { list-style: none; padding: 0; }
+        .topic-item { display: flex; justify-content: space-between; align-items: center; padding: 12px; border: 1px solid #e0e0e0; border-radius: 8px; margin-bottom: 10px; background: #fafafa; }
+        .status { font-size: 0.85rem; color: #555; margin-left: 8px; }
+        .status.active { color: #27ae60; font-weight: bold; }
+        .status.disabled { color: #999; }
+        #msgBox { margin-top: 15px; }
+        .success-alert { padding: 10px 14px; background: #eafaf1; border-left: 4px solid #27ae60; color: #1e8449; border-radius: 4px; margin-bottom: 8px; }
+        footer { text-align: center; padding: 20px; color: #777; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Notification & Subscription Panel</h1>
+    </header>
+
+    <main>
+        <section class="top-controls">
+            <input type="text" id="newTopicInput" placeholder="Enter new topic (e.g. AI Updates)">
+            <button id="addTopicBtn">Add Topic</button>
+            <button id="subAllBtn" class="sub-btn">Subscribe All</button>
+            <button id="unsubAllBtn" class="unsub-btn">Unsubscribe All</button>
+        </section>
+
+        <section>
+            <ul class="topic-list" id="topicList">
+                <li class="topic-item">
+                    <span>Tech News <small class="status active">(Enabled)</small></span>
+                    <div>
+                        <button class="toggle-btn sub-btn">Unsubscribe</button>
+                        <button class="remove-btn">Remove</button>
+                    </div>
+                </li>
+                <li class="topic-item">
+                    <span>Job Alerts <small class="status active">(Enabled)</small></span>
+                    <div>
+                        <button class="toggle-btn sub-btn">Unsubscribe</button>
+                        <button class="remove-btn">Remove</button>
+                    </div>
+                </li>
+                <li class="topic-item">
+                    <span>Weekly Digest <small class="status disabled">(Disabled)</small></span>
+                    <div>
+                        <button class="toggle-btn sub-btn">Subscribe</button>
+                        <button class="remove-btn">Remove</button>
+                    </div>
+                </li>
+                <li class="topic-item">
+                    <span>Product Offers <small class="status active">(Enabled)</small></span>
+                    <div>
+                        <button class="toggle-btn sub-btn">Unsubscribe</button>
+                        <button class="remove-btn">Remove</button>
+                    </div>
+                </li>
+                <li class="topic-item">
+                    <span>Security Alerts <small class="status active">(Enabled)</small></span>
+                    <div>
+                        <button class="toggle-btn sub-btn">Unsubscribe</button>
+                        <button class="remove-btn">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <div id="msgBox"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Notification Center</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="event-subscription.js"></script>
+</body>
+</html>
